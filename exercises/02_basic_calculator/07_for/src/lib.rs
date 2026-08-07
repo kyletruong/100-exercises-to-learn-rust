@@ -1,6 +1,10 @@
 // Rewrite the factorial function using a `for` loop.
 pub fn factorial(n: u32) -> u32 {
-    todo!()
+    let mut res = 1u32;
+    for i in 1u32..=n {
+        res *= i
+    }
+    res
 }
 
 #[cfg(test)]
